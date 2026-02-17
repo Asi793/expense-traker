@@ -1,0 +1,10 @@
+.filter-section {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filter-section input,
+.filter-section select {
+  flex: 1;
+}
